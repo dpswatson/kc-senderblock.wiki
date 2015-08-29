@@ -1,7 +1,7 @@
-# Prerequisites
+### Prerequisites
 - root access on a PC running Linux with read/write access to the Kerio Connect store directory
 
-# Steps
+### Steps
 1. Install swatch (if necessary). On Debian/Ubuntu: apt-get install swatch
 2. Save the .swatchrc file into /root
 3. Make the directory for the script file: mkdir /opt/senderblock
