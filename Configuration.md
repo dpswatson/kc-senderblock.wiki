@@ -5,7 +5,7 @@
 1. Install **swatch** (if necessary). On Debian/Ubuntu: `apt-get install swatch`
 2. Save the **.swatchrc** file into /root
 3. Make the directory for the script file: `mkdir /opt/senderblock`
-4. Save the senderblock.bash file into /opt/senderblock
-5. chmod +x /opt/senderblock/senderblock.bash
-6. If you're not on the Kerio Connect server (or if the store directory has been moved), edit the STOREDIR parameter in the senderblock.bash file.
+4. Save the **senderblock.bash** file into **/opt/senderblock**
+5. `chmod +x /opt/senderblock/senderblock.bash`
+6. If you're not on the Kerio Connect server (or if the store directory has been moved), edit the **STOREDIR** parameter in the **senderblock.bash** file.
 7. 
