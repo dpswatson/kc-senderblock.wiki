@@ -4,6 +4,6 @@ This is not a Kerio product, and it uses undocumented methods of modifying the m
 
 Having said that, in the five years that I've been working with Kerio Connect, the format of the mail filters has not changed. So we've got that going for us, which is nice.
 
-There's no way that I know of to create a new mail filter that is not editable by the end user, so there's the possibility that users will make changes. Generally, as long as the only changes are adding and removing addresses to block, that's fine, and will continue to work as expected. Any other manual changes to the filter rule will be discarded the next time the script adds or removes an address.
+There's no way that I know of to create a new mail filter that is not editable by the end user, so there's the possibility that users will make changes. Generally, as long as the only changes are adding and removing addresses to block, that's fine, and will continue to work as expected. Any other manual changes to the filter rule will be discarded the next time the script adds or removes an address. 
 
 There is no error checking in the sc
