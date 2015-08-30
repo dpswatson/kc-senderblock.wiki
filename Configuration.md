@@ -8,4 +8,8 @@
 4. Save the **senderblock.bash** file into **/opt/senderblock**
 5. `chmod +x /opt/senderblock/senderblock.bash`
 6. If you're not on the Kerio Connect server (or if the store directory has been moved), edit the `STOREDIR` parameter in the **senderblock.bash** file.
-7. Start the swatch process in daemon mode: `swatch --tail-file=/opt/kerio/mailserver/store/logs/spam.log --daemon`
+7. (optional) edit the `RULENAME` and `LOGFILE` parameters in the **senderblock.bash** file. 
+7. Start the swatch process with the following parameters:  
+--tail-file: the full path to **spam.log**  
+--daemon (optional): run in the background  
+example: `swatch --tail-file=/opt/kerio/mailserver/store/logs/spam.log --daemon`
